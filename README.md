@@ -1,2 +1,2 @@
-# Regression_Assignment_Full_Marks.ipynb
-Regression_Assignment_Full_Marks.ipynb
+# Regression_Assignment_.ipynb
+Regression_Assignment.ipynb
